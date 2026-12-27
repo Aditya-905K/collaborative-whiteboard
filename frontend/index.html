@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whiteboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <form id="join">
+      <input id="name" placeholder="Your name" maxlength="20" required>
+      <input id="room" placeholder="Room code" pattern="[A-Za-z0-9]{3,12}" title="3 to 12 letters or numbers" required>
+      <button>Join room</button>
+    </form>
+    <p id="status">Join a room to start drawing.</p>
+  </header>
+  <nav>
+    <button data-tool="pen" class="active">Pen</button>
+    <button data-tool="line">Line</button>
+    <button data-tool="rect">Rectangle</button>
+    <button data-tool="eraser">Eraser</button>
+    <label>Colour <input type="color" id="color" value="#1d3557"></label>
+    <label>Size <input type="range" id="size" min="1" max="40" value="4"></label>
+    <button id="undo">Undo</button>
+    <button id="clear">Clear for everyone</button>
+  </nav>
+  <canvas id="board" width="1200" height="700"></canvas>
+  <script src="js/tools.js"></script>
+  <script src="js/canvas.js"></script>
+  <script src="js/websocket.js"></script>
+  <script src="js/room.js"></script>
+</body>
+</html>
