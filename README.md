@@ -8,13 +8,9 @@ Built with **FastAPI**, **WebSockets**, **SQLite** and plain **HTML, CSS and Jav
 
 **Home screen**
 
-![Home screen](docs/images/home.png)
+![Home screen](<img width="903" height="1278" alt="image" src="https://github.com/user-attachments/assets/8f3aa473-beb8-49df-8b90-167a738cc433" />
+)
 
-**Two people in one room**
-
-| Asha’s screen | Ravi’s screen |
-|---|---|
-| ![Asha](docs/images/drawing-user1.png) | ![Ravi](docs/images/drawing-user2.png) |
 
 ## Features
 - Pen, line, rectangle and eraser
